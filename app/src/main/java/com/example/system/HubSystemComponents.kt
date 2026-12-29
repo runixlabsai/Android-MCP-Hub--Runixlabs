@@ -36,7 +36,7 @@ object HubNotificationHelper {
             val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             val ch = NotificationChannel(
                 CHANNEL_ID,
-                "MCP Hub Health & Security Alerts",
+                "Android-MCP-Hub--Runixlabs Health & Security Alerts",
                 NotificationManager.IMPORTANCE_DEFAULT,
             ).apply {
                 description = "Alerts for pending plugin approvals, circuit breakers, and offline nodes."
@@ -78,7 +78,7 @@ class HubQuickSettingsTile : TileService() {
         super.onStartListening()
         qsTile?.apply {
             state = Tile.STATE_ACTIVE
-            label = "MCP Hub"
+            label = "Android-MCP-Hub--Runixlabs"
             subtitle = "Tap to open"
             updateTile()
         }
@@ -186,14 +186,14 @@ class HubHealthWorker(
                 HubNotificationHelper.postAlert(
                     applicationContext,
                     1001,
-                    "MCP Hub Security Review",
+                    "Android-MCP-Hub--Runixlabs Security Review",
                     "$pending plugin(s) are awaiting approval.",
                 )
             } else if (errors > 0) {
                 HubNotificationHelper.postAlert(
                     applicationContext,
                     1002,
-                    "MCP Hub Health Alert",
+                    "Android-MCP-Hub--Runixlabs Health Alert",
                     "$errors connected plugin(s) reported errors.",
                 )
             }

@@ -231,7 +231,7 @@ class McpProtocolClient(private val context: Context) {
                     put(
                         "clientInfo",
                         JSONObject().apply {
-                            put("name", "MCP Master Hub")
+                            put("name", "Android-MCP-Hub--Runixlabs")
                             put("version", "1.0.0")
                         },
                     )
@@ -700,7 +700,7 @@ class McpProtocolClient(private val context: Context) {
     fun buildDeviceStatusJson(uptimeSeconds: Long, port: Int, pluginCount: Int, includeMemory: Boolean): String {
         val t = readDeviceTelemetry()
         return JSONObject().apply {
-            put("hub", "MCP Master Hub")
+            put("hub", "Android-MCP-Hub--Runixlabs")
             put("androidApi", Build.VERSION.SDK_INT)
             put("deviceModel", "${Build.MANUFACTURER} ${Build.MODEL}")
             put("loopbackEndpoint", "http://127.0.0.1:$port/mcp")

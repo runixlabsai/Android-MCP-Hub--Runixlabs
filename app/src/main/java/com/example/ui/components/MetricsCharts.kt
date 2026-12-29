@@ -210,7 +210,7 @@ fun QrPairingDialog(
                     ) {
                         Image(
                             bitmap = qrBitmap,
-                            contentDescription = "MCP Hub pairing QR code",
+                            contentDescription = "Android-MCP-Hub--Runixlabs pairing QR code",
                             modifier = Modifier.fillMaxSize(),
                         )
                     }

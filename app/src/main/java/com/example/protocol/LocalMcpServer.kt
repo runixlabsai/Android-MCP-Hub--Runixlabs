@@ -183,7 +183,7 @@ class LocalMcpServer(
             val uptime = if (st.startedAtMs > 0) (System.currentTimeMillis() - st.startedAtMs) / 1000L else 0L
             return 200 to JSONObject().apply {
                 put("status", "ok")
-                put("hub", "MCP Master Hub")
+                put("hub", "Android-MCP-Hub--Runixlabs")
                 put("schema", PluginManifestParser.SCHEMA_VERSION)
                 put("uptimeSeconds", uptime)
                 put("handledRequests", st.handledRequests)
@@ -263,7 +263,7 @@ class LocalMcpServer(
                     put(
                         "serverInfo",
                         JSONObject().apply {
-                            put("name", "MCP Master Hub")
+                            put("name", "Android-MCP-Hub--Runixlabs")
                             put("version", "2.0.0")
                         },
                     )
@@ -329,7 +329,7 @@ class LocalMcpServer(
                     JSONArray().put(
                         JSONObject().apply {
                             put("name", "integration_blueprint")
-                            put("description", "Template for connecting an external program to MCP Master Hub")
+                            put("description", "Template for connecting an external program to Android-MCP-Hub--Runixlabs")
                         },
                     ),
                 ),

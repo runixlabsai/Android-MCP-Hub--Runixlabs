@@ -132,7 +132,7 @@ class AiGovernanceEngine {
 
     private val systemPrompt = content {
         text(
-            "You are the autonomous AI Governance & Integration Architect inside MCP Master Hub on Android. " +
+            "You are the autonomous AI Governance & Integration Architect inside Android-MCP-Hub--Runixlabs on Android. " +
                 "You analyze permanent connection memory (both active and previously removed plugins), open/half-open circuit breakers, " +
                 "EWMA latency anomalies, schema drift flags, dead-letter queue failures, SLO breaches, and HTTP/2 pool telemetry. " +
                 "Diagnose root causes concretely and recommend minimal, safe, targeted recalibrations to keep all integrations communicating seamlessly. " +
@@ -300,7 +300,7 @@ class AiGovernanceEngine {
 
     suspend fun analyzeAndPlanRecalibration(contextSnapshotJson: String): GovernanceAnalysisResult {
         val prompt = """
-            Analyze this live MCP Master Hub telemetry and permanent connection memory snapshot.
+            Analyze this live Android-MCP-Hub--Runixlabs telemetry and permanent connection memory snapshot.
             Identify current or recurring integration issues and return up to 5 actionable recalibrations.
             Snapshot JSON:
             $contextSnapshotJson
@@ -375,7 +375,7 @@ class AiGovernanceEngine {
         catalogJson: String,
     ): GeneratedRouteDraft {
         val prompt = """
-            Design a safe, executable MCP Master Hub routing rule for the user's request.
+            Design a safe, executable Android-MCP-Hub--Runixlabs routing rule for the user's request.
             Use ONLY plugin IDs and tool names present in the catalog below. Include Saga compensation only if appropriate.
             Catalog JSON:
             $catalogJson

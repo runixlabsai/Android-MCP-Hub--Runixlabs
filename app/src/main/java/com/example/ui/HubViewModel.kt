@@ -957,7 +957,7 @@ class HubViewModel(application: Application) : AndroidViewModel(application) {
                     "params",
                     JSONObject().apply {
                         put("name", "hub_core.echo")
-                        put("arguments", JSONObject().put("message", "Hello from MCP Master Hub Loopback!").put("tag", "self_test"))
+                        put("arguments", JSONObject().put("message", "Hello from Android-MCP-Hub--Runixlabs Loopback!").put("tag", "self_test"))
                     },
                 )
             }.toString()

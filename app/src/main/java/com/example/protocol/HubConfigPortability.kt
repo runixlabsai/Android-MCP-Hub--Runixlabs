@@ -190,7 +190,7 @@ object HubConfigPortability {
 
     /**
      * Generates a ready-to-run Streamable HTTP + Bearer Auth bridge script so desktop/Termux
-     * stdio MCP servers can connect safely to MCP Master Hub over HTTP/LAN.
+     * stdio MCP servers can connect safely to Android-MCP-Hub--Runixlabs over HTTP/LAN.
      */
     fun generateStdioHttpBridgeScript(
         entry: StdioServerEntry,
@@ -202,8 +202,8 @@ object HubConfigPortability {
         }
         return """
             #!/usr/bin/env python3
-            \"\"\"MCP Hub Stdio -> Streamable HTTP Bridge for '${entry.name}'.
-            Run on desktop or Termux, then register http://<HOST>:$port/mcp in MCP Hub.
+            \"\"\"Android-MCP-Hub--Runixlabs Stdio -> Streamable HTTP Bridge for '${entry.name}'.
+            Run on desktop or Termux, then register http://<HOST>:$port/mcp in Android-MCP-Hub--Runixlabs.
             Set BRIDGE_TOKEN env var before starting (never hardcode real secrets).
             \"\"\"
             import hashlib, hmac, json, os, subprocess, threading

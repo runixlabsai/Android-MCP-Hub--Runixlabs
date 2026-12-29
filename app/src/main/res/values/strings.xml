@@ -1,11 +1,11 @@
 <resources>
-    <string name="app_name">MCP Hub</string>
+    <string name="app_name">Android-MCP-Hub--Runixlabs</string>
     <string name="nav_hub">Hub</string>
     <string name="nav_plugins">Plugins</string>
     <string name="nav_tools">Tools</string>
     <string name="nav_bridges">Bridges</string>
     <string name="nav_logs">Logs</string>
-    <string name="hub_title">MCP Master Hub</string>
+    <string name="hub_title">Android-MCP-Hub--Runixlabs</string>
     <string name="hub_subtitle">Universal Integration Gateway</string>
     <string name="server_running">RUNNING</string>
     <string name="server_stopped">STOPPED</string>
@@ -28,7 +28,7 @@
     <string name="action_clear_logs">Clear Logs</string>
     <string name="action_export_config">Export Config</string>
     <string name="action_import_config">Import Config</string>
-    <string name="cd_hub_topology">MCP Hub network topology illustration</string>
+    <string name="cd_hub_topology">Android-MCP-Hub--Runixlabs network topology illustration</string>
     <string name="cd_empty_bridges">Modular bridge connector illustration</string>
     <string name="cd_back">Navigate back</string>
     <string name="cd_settings">Open hub settings</string>
@@ -58,8 +58,8 @@
     <string name="empty_kv_desc">Store key-value state here so external apps, plugins, and bridges can exchange shared context.</string>
     <string name="settings_title">Hub Settings &amp; Security</string>
     <string name="settings_subtitle">Enrollment, Port &amp; Portability</string>
-    <string name="tile_hub_label">MCP Hub</string>
-    <string name="widget_hub_label">MCP Hub Status</string>
+    <string name="tile_hub_label">Android-MCP-Hub--Runixlabs</string>
+    <string name="widget_hub_label">Android-MCP-Hub--Runixlabs Status</string>
     <string name="shortcut_ai_analyze_short">AI Analyze</string>
     <string name="shortcut_ai_analyze_long">Run AI Governance Hub Analysis</string>
     <string name="shortcut_quick_route_short">Quick Route</string>

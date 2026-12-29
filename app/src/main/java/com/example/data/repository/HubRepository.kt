@@ -621,7 +621,7 @@ class HubRepository(
             recordTraffic(
                 direction = TrafficDirection.INTERNAL,
                 method = "ping",
-                sourceName = "MCP Master Hub",
+                sourceName = "Android-MCP-Hub--Runixlabs",
                 targetName = plugin.name,
                 pluginId = plugin.id,
                 statusCode = 200,
@@ -640,7 +640,7 @@ class HubRepository(
         recordTraffic(
             direction = TrafficDirection.OUTBOUND,
             method = "initialize",
-            sourceName = "MCP Master Hub",
+            sourceName = "Android-MCP-Hub--Runixlabs",
             targetName = plugin.name,
             pluginId = plugin.id,
             statusCode = initResult.statusCode,
@@ -707,7 +707,7 @@ class HubRepository(
             recordTraffic(
                 direction = TrafficDirection.OUTBOUND,
                 method = "tools/list",
-                sourceName = "MCP Master Hub",
+                sourceName = "Android-MCP-Hub--Runixlabs",
                 targetName = plugin.name,
                 pluginId = plugin.id,
                 statusCode = capResult.statusCode,
@@ -1166,7 +1166,7 @@ class HubRepository(
                 val out = JSONObject().apply {
                     put("echo", args.optString("message", ""))
                     if (args.has("tag")) put("tag", args.optString("tag"))
-                    put("server", "MCP Master Hub")
+                    put("server", "Android-MCP-Hub--Runixlabs")
                     put("traceId", traceContext.traceId)
                     put("timestampMs", System.currentTimeMillis())
                 }.toString(2)
@@ -1246,7 +1246,7 @@ class HubRepository(
             }
             "intent_gateway.dispatch_share" -> {
                 val text = args.optString("text", "")
-                val subject = args.optString("subject", "MCP Hub Payload")
+                val subject = args.optString("subject", "Android-MCP-Hub--Runixlabs Payload")
                 withContext(Dispatchers.Main) { onShareDispatchRequest?.invoke(text, subject) }
                 McpCallResult(true, 200, System.currentTimeMillis() - start, argumentsJson, JSONObject().put("dispatched", true).put("length", text.length).toString(2))
             }
@@ -2248,7 +2248,7 @@ class HubRepository(
             put("apiKey", res.issuedCredentials.apiKeyPlain)
             put("hmacSecret", res.issuedCredentials.hmacSecret)
             put("approvedScopes", JSONArray(PluginSecurityManager.parseScopesCsv(res.plugin.approvedScopesCsv).toList()))
-            put("message", if (autoApprove) "Plugin registered and trusted." else "Plugin enrolled. Waiting for admin approval in MCP Hub UI.")
+            put("message", if (autoApprove) "Plugin registered and trusted." else "Plugin enrolled. Waiting for admin approval in Android-MCP-Hub--Runixlabs UI.")
         }
     }
 

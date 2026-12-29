@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "MCP Hub"
+rootProject.name = "Android-MCP-Hub--Runixlabs"
 
 include(":app")

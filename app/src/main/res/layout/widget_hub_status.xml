@@ -18,7 +18,7 @@
             android:id="@+id/widget_title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="MCP Hub"
+            android:text="Android-MCP-Hub--Runixlabs"
             android:textColor="#22D3EE"
             android:textSize="14sp"
             android:textStyle="bold" />

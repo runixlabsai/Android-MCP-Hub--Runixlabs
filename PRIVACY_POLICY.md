@@ -1,11 +1,11 @@
-# MCP Hub — Privacy Policy
+# Android-MCP-Hub--Runixlabs — Privacy Policy
 
 **Effective Date:** December 29, 2026  
 **Application ID:** `com.aistudio.mcphub.vqrtzk`  
 **Version:** 2.0 (versionCode 2)
 
 ## 1. Local-First Data Storage
-MCP Hub stores enrolled plugin metadata, routing rules, Zero-Trust policy rules, Shared Context KV entries, traffic inspection logs, and connection health memory **locally on your device** in a private Room database and DataStore preferences.
+Android-MCP-Hub--Runixlabs stores enrolled plugin metadata, routing rules, Zero-Trust policy rules, Shared Context KV entries, traffic inspection logs, and connection health memory **locally on your device** in a private Room database and DataStore preferences.
 
 - Databases, shared preferences, and DataStore files are explicitly **excluded from Android cloud Auto Backup and device-to-device transfer**.
 - API keys issued by the hub are stored as SHA-256 hashes; sensitive secrets are encrypted using Android Keystore-backed cryptography.
@@ -27,4 +27,4 @@ Cloud AI features (AI Hub Analysis, Autonomous Anomaly Watchdog, Governance Advi
 - **`POST_NOTIFICATIONS` / `FOREGROUND_SERVICE` (`dataSync`)**: Used solely when you enable the Always-On Local Gateway so the loopback MCP endpoint remains active and displays a persistent status notification.
 
 ## 5. Data Export & Deletion
-You control all data locally. You can delete individual plugins, connection memories, snapshots, or logs at any time, export AES-256-GCM encrypted or HMAC-signed workspace bundles, or remove all data by clearing app storage or uninstalling MCP Hub.
+You control all data locally. You can delete individual plugins, connection memories, snapshots, or logs at any time, export AES-256-GCM encrypted or HMAC-signed workspace bundles, or remove all data by clearing app storage or uninstalling Android-MCP-Hub--Runixlabs.

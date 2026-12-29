@@ -286,7 +286,7 @@ object PluginManifestParser {
                 id = id,
                 name = rawName,
                 version = obj.optString("version", "1.0.0"),
-                description = obj.optString("description", "External MCP Hub plugin"),
+                description = obj.optString("description", "External Android-MCP-Hub--Runixlabs plugin"),
                 vendor = obj.optString("vendor", "External App"),
                 transport = transport,
                 endpointUrl = obj.optString("endpoint", obj.optString("endpointUrl", "")).trim(),
@@ -341,7 +341,7 @@ object PluginManifestParser {
           "name": "Custom Service",
           "version": "1.0.0",
           "vendor": "My Team",
-          "description": "External program registered with MCP Master Hub",
+          "description": "External program registered with Android-MCP-Hub--Runixlabs",
           "transport": "STREAMABLE_HTTP",
           "endpoint": "https://api.example.com/mcp",
           "auth": {

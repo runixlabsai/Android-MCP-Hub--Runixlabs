@@ -1,7 +1,7 @@
-# MCP Hub v2.0 — Release Notes & Play Console Checklist
+# Android-MCP-Hub--Runixlabs v2.0 — Release Notes & Play Console Checklist
 
 ## What's New in v2.0 (versionCode 2)
-- **Universal MCP Master Hub**: Enroll HTTP/Streamable HTTP, SSE, WebSocket, and Android Intent plugins with capability discovery, OpenAPI import, and LAN scanning.
+- **Universal Android-MCP-Hub--Runixlabs Gateway**: Enroll HTTP/Streamable HTTP, SSE, WebSocket, and Android Intent plugins with capability discovery, OpenAPI import, and LAN scanning.
 - **Cross-System Routing Engine**: Chain multi-step DAG workflows with conditional branching, retries, parallel execution groups, and Saga compensating rollbacks.
 - **AI Governance & Studio Hub**: Powered by Firebase AI Logic with permanent connection memory, closed-loop self-healing with automatic verification/rollback, interactive Advisor chat, natural-language Route Architect, and natural-language Policy Compiler.
 - **Zero-Trust Security**: Per-plugin SHA-256 API keys & HMAC replay protection, declarative policies (`DENY_TOOL`, `HOST_ALLOWLIST`, `TIME_WINDOW`, `CAPABILITY_LEASE`, `REQUIRE_APPROVAL` human-in-the-loop gate), OAuth 2.1 + PKCE (`S256`) browser sign-in, biometric locks, Panic Quarantine confirmation, and hardware ECDSA P-256 mTLS identity.
@@ -18,7 +18,7 @@
 - **Foreground Service Declaration (`dataSync`)**: Optional user-toggled Always-On Local Gateway keeping the local loopback MCP JSON-RPC endpoint reachable by companion apps on the device.
 - **Physical Device Verification Checklist**:
   - [ ] Toggle Quick Settings tile and inspect Home Screen widget updates
-  - [ ] Share text/JSON from another app into MCP Hub via Android Share Sheet
+  - [ ] Share text/JSON from another app into Android-MCP-Hub--Runixlabs via Android Share Sheet
   - [ ] Test `mcphub://oauth/callback` browser return on an OAuth 2.1 + PKCE server
   - [ ] Trigger `AI Analyze`, `Quick Route`, and `Panic Stop` launcher shortcuts
   - [ ] Verify signed release APK/AAB smoke test with R8 shrinking enabled

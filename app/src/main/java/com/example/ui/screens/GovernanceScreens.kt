@@ -116,7 +116,7 @@ fun MeshFederationScreen(
                             Text("Federated Hub Peers", style = MaterialTheme.typography.titleMedium)
                         }
                         Text(
-                            "Link remote MCP Hub nodes on LAN or HTTPS for gossip discovery and automatic tool failover when primary plugins fail.",
+                            "Link remote Android-MCP-Hub--Runixlabs nodes on LAN or HTTPS for gossip discovery and automatic tool failover when primary plugins fail.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -146,7 +146,7 @@ fun MeshFederationScreen(
                         ) {
                             Text("No federated peers configured", style = MaterialTheme.typography.titleSmall)
                             Text(
-                                "Add another MCP Hub endpoint (e.g. http://192.168.1.40:3847) to sync plugins and enable failover.",
+                                "Add another Android-MCP-Hub--Runixlabs endpoint (e.g. http://192.168.1.40:3847) to sync plugins and enable failover.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )

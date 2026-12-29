@@ -174,7 +174,7 @@ fun McpHubApp(viewModel: HubViewModel) {
                 )
                 val info = androidx.biometric.BiometricPrompt.PromptInfo.Builder()
                     .setTitle(title)
-                    .setSubtitle("Confirm identity to modify MCP Hub trust state")
+                    .setSubtitle("Confirm identity to modify Android-MCP-Hub--Runixlabs trust state")
                     .setAllowedAuthenticators(androidx.biometric.BiometricManager.Authenticators.BIOMETRIC_WEAK or androidx.biometric.BiometricManager.Authenticators.DEVICE_CREDENTIAL)
                     .build()
                 prompt.authenticate(info)
@@ -194,7 +194,7 @@ fun McpHubApp(viewModel: HubViewModel) {
             putExtra(Intent.EXTRA_SUBJECT, subject)
             putExtra(Intent.EXTRA_TEXT, text)
         }
-        context.startActivity(Intent.createChooser(sendIntent, "Share via MCP Hub"))
+        context.startActivity(Intent.createChooser(sendIntent, "Share via Android-MCP-Hub--Runixlabs"))
     }
 
     val gatewayNotifLauncher = rememberLauncherForActivityResult(

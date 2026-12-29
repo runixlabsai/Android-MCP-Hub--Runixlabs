@@ -46,7 +46,7 @@ class HubGatewayService : Service() {
         )
         val notif = NotificationCompat.Builder(this, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_tile_hub)
-            .setContentTitle("MCP Hub Gateway Active")
+            .setContentTitle("Android-MCP-Hub--Runixlabs Gateway Active")
             .setContentText("Listening on 127.0.0.1:$port · Always-on mode")
             .setOngoing(true)
             .setContentIntent(openPi)
@@ -88,7 +88,7 @@ class HubGatewayService : Service() {
                 val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
                 val ch = NotificationChannel(
                     CHANNEL_ID,
-                    "MCP Hub Always-On Gateway",
+                    "Android-MCP-Hub--Runixlabs Always-On Gateway",
                     NotificationManager.IMPORTANCE_LOW,
                 ).apply {
                     description = "Keeps the local MCP loopback gateway active while backgrounded."

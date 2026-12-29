@@ -22,7 +22,7 @@ class HubReleaseVerificationTest {
     @Test
     fun `version metadata and app name are release ready`() {
         val context = ApplicationProvider.getApplicationContext<Context>()
-        assertEquals("MCP Hub", context.getString(R.string.app_name))
+        assertEquals("Android-MCP-Hub--Runixlabs", context.getString(R.string.app_name))
         assertEquals("2.0", BuildConfig.VERSION_NAME)
         assertTrue(BuildConfig.VERSION_CODE >= 2)
     }
