@@ -1,0 +1,6 @@
+{
+  "name": "MCP Hub",
+  "description": "Universal Model Context Protocol master hub with a secure plugin registry, live loopback MCP server, cross-system DAG routing, AI Governance & Studio builders, Zero-Trust policies, OAuth 2.1 + PKCE, stdio bridge generator, and traffic diff inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

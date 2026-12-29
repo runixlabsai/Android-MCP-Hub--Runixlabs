@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "android-priv-desktop-adb": {
+      "command": "python3",
+      "args": ["/ABS/PATH/TO/android_priv_mcp_server.py"],
+      "env": {
+        "ANDROID_PRIV_SETUP_SCRIPT": "/ABS/PATH/TO/android_priv_setup.sh",
+        "ANDROID_PRIV_DL_DIR": "/ABS/PATH/TO/downloads",
+        "ANDROID_PRIV_ADB_SERIAL": "",
+        "ANDROID_PRIV_ALLOW_INSTALL": "0",
+        "ANDROID_PRIV_ALLOW_SU": "0",
+        "ANDROID_PRIV_REQUIRE_SHA256": "1",
+        "ANDROID_PRIV_CMD_TIMEOUT_SEC": "20",
+        "ANDROID_PRIV_MAX_OUTPUT_BYTES": "16384"
+      }
+    },
+    "android-priv-termux": {
+      "command": "/data/data/com.termux/files/usr/bin/python3",
+      "args": ["/data/data/com.termux/files/home/mcp/android_priv_mcp_server.py"],
+      "env": {
+        "ANDROID_PRIV_SETUP_SCRIPT": "/data/data/com.termux/files/home/mcp/android_priv_setup.sh",
+        "ANDROID_PRIV_DL_DIR": "/data/data/com.termux/files/home/storage/downloads",
+        "ANDROID_PRIV_ALLOW_INSTALL": "0",
+        "ANDROID_PRIV_ALLOW_SU": "0",
+        "ANDROID_PRIV_REQUIRE_SHA256": "1",
+        "ANDROID_PRIV_CMD_TIMEOUT_SEC": "20",
+        "ANDROID_PRIV_MAX_OUTPUT_BYTES": "16384"
+      }
+    }
+  }
+}

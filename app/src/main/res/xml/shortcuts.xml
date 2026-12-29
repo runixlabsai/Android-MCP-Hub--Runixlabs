@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="ai_analyze_hub"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_hub"
+        android:shortcutShortLabel="@string/shortcut_ai_analyze_short"
+        android:shortcutLongLabel="@string/shortcut_ai_analyze_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mcphub://ai-analyze"
+            android:targetPackage="com.aistudio.mcphub.vqrtzk"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="run_quick_route"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_hub"
+        android:shortcutShortLabel="@string/shortcut_quick_route_short"
+        android:shortcutLongLabel="@string/shortcut_quick_route_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mcphub://route?id=route_telemetry_snapshot"
+            android:targetPackage="com.aistudio.mcphub.vqrtzk"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="panic_quarantine"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_hub"
+        android:shortcutShortLabel="@string/shortcut_panic_short"
+        android:shortcutLongLabel="@string/shortcut_panic_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mcphub://panic-quarantine"
+            android:targetPackage="com.aistudio.mcphub.vqrtzk"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>
